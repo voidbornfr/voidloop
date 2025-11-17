@@ -1,0 +1,72 @@
+name: voidloop
+description: A sleek music streaming app by Rishab
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Supabase
+  supabase_flutter: ^2.0.0
+  
+  # Audio
+  just_audio: ^0.9.36
+  just_audio_background: ^0.0.1-beta.10
+  audio_service: ^0.18.12
+  audio_session: ^0.1.18
+  audioplayers: ^5.2.1  # For Windows/Desktop support
+  
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  flutter_slidable: ^3.0.1
+  
+  # Storage
+  path_provider: ^2.1.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Image & File Handling
+  image_picker: ^1.0.7
+  permission_handler: ^11.2.0
+  file_picker: ^8.1.6
+  
+  # Utils
+  share_plus: ^7.2.1
+  uuid: ^4.2.2
+  
+  # Windows API access for Discord RPC
+  win32: ^5.1.0
+  ffi: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - public/logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "public/logo.png"
+  adaptive_icon_foreground: "public/logo.png"
+  adaptive_icon_background: "#000000"
+  min_sdk_android: 21
